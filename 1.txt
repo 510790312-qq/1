@@ -2253,12 +2253,16 @@
       "url": "https://gh-proxy.org/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
     },
    {
-      "name": "电视直播",
+      "name": "ip4",
       "url": "https://live.hacks.tools/tv/iptv4.m3u"
     },
    {
-      "name": "B",
-      "url": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/B.txt"
+      "name": "ip6",
+      "url": "https://live.hacks.tools/tv/iptv6.m3u"
+    }
+   {
+      "name": "国际源",
+      "url": "https://live.hacks.tools/iptv/index.m3u"
     }
   ]
 }
