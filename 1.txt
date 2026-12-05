@@ -2259,8 +2259,8 @@
       "url": "https://gh-proxy.org/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
     },
    {
-      "name": "A",
-      "url": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/A.txt"
+      "name": "电视直播",
+      "url": "https://github.com/510790312-qq/1/blob/main/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD.json"
     },
    {
       "name": "B",
