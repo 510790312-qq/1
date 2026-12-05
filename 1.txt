@@ -2260,7 +2260,7 @@
     },
    {
       "name": "电视直播",
-      "url": "https://github.com/510790312-qq/1/blob/main/dszb.txt"
+      "url": "https://raw.githubusercontent.com/510790312-qq/1/refs/heads/main/dszb.txt"
     },
    {
       "name": "B",
