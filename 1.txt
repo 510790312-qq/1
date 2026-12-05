@@ -2265,8 +2265,8 @@
       "url": "https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/jp.m3u"
     }
    {
-      "name": "国际源",
-      "url": "https://live.hacks.tools/iptv/index.m3u"
+      "name": "韩国Panda",
+      "url": "https://jsnzkpg4.pages.dev/https://xiongmao.caonizuzong.indevs.in/all.m3u"
     }
    {
       "name": "成人",
