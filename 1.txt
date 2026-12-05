@@ -1,4 +1,4 @@
-3{
+{
   "spider": "",
   "wallpaper": "https://tu.ltyuanfang.cn/api/fengjing.php",
   "warningText": "资源来自网络-免费",
@@ -2259,8 +2259,8 @@
       "url": "https://gh-proxy.org/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
     },
    {
-      "name": "电视直播",
-      "url": "https://raw.githubusercontent.com/510790312-qq/1/refs/heads/main/dszb.txt"
+      "name": "A",
+      "url": "https://gh-proxy.org/https://github.com/510790312-qq/1/blob/main/dszb.txt"
     },
    {
       "name": "B",
