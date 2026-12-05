@@ -2253,8 +2253,8 @@
       "url": "https://gh-proxy.org/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
     },
    {
-      "name": "A",
-      "url": "https://gh-proxy.org/https://github.com/510790312-qq/1/blob/main/dszb.txt"
+      "name": "电视直播",
+      "url": "https://live.hacks.tools/tv/iptv4.m3u"
     },
    {
       "name": "B",
