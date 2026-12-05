@@ -1,4 +1,4 @@
-{
+3{
   "spider": "",
   "wallpaper": "https://tu.ltyuanfang.cn/api/fengjing.php",
   "warningText": "资源来自网络-免费",
@@ -2260,7 +2260,7 @@
     },
    {
       "name": "电视直播",
-      "url": "https://github.com/510790312-qq/1/blob/main/%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD.json"
+      "url": "https://raw.githubusercontent.com/510790312-qq/1/refs/heads/main/电视直播.json"
     },
    {
       "name": "B",
