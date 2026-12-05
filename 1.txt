@@ -2258,11 +2258,19 @@
     },
    {
       "name": "ip6",
-      "url": "https://live.hacks.tools/tv/iptv6.m3u"
+      "url": "https://ytv1.ccwu.cc/output/live.m3u"
+    }
+   {
+      "name": "日本",
+      "url": "https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/jp.m3u"
     }
    {
       "name": "国际源",
       "url": "https://live.hacks.tools/iptv/index.m3u"
+    }
+   {
+      "name": "成人",
+      "url": "https://raw.githubusercontent.com/atsushi444/adult/refs/heads/main/playlist.m3u"
     }
   ]
 }
