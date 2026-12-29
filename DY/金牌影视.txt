@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "com.idj.ext.jinpaiys",
+  "name": "金牌影视",
+  "version": "1.0.0",
+  "author": {
+    "name": "小多"
+  },
+  "description": "金牌影视：短剧·最新\/最热\/高分、电影、电视剧、综艺、动漫，搜索，详情选集，三档清晰度在线播放。‌‌​​‌‌​​‌‌‌​​​‌‌​​​‌‌​‌​​​‌‌​‌‌‌​‌​​‌‌​‌​‌​‌​‌​​",
+  "type": "video",
+  "adult": false,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "jinpaiys.js",
+  "permissions": {
+    "http": [
+      "www.lwdys.com",
+      "*.3688baihuo.com",
+      "*.kqgfbs.com",
+      "obs.3688baihuo.com",
+      "kqgfbs.com",
+      "m.lwdys.com",
+      "*.zyxsuntech.com",
+      "jpbfafc45195.duoapps.workers.dev",
+      "yydsys.qzz.io",
+      "zyxsuntech.com"
+    ],
+    "media": [
+      "jpbfafc45195.duoapps.workers.dev",
+      "yydsys.qzz.io",
+      "zyxsuntech.com",
+      "www.lwdys.com",
+      "*.zyxsuntech.com",
+      "*.3688baihuo.com",
+      "obs.3688baihuo.com",
+      "kqgfbs.com",
+      "m.lwdys.com",
+      "*.kqgfbs.com"
+    ],
+    "cloudflare": false,
+    "storage": true,
+    "login": false
+  },
+  "capabilities": [
+    "search",
+    "home",
+    "play",
+    "detail",
+    "category"
+  ],
+  "settings": [],
+  "integrity": {
+    "files": {
+      "jinpaiys.js": "sha256-S7ZwfH6\/KJqYN3GRIkxu55mnrddSNkwwK5k8z\/5L3Ew="
+    }
+  }
+}

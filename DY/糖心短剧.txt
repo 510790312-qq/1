@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "com.idj.txdrama",
+  "name": "糖心短剧",
+  "version": "1.0.6",
+  "author": {
+    "name": "小多"
+  },
+  "description": "糖心短剧：AI短剧、AI漫剧、都市\/古装\/末世题材与糖心18+，免登录在线播放。​​‌​‌​‌‌​‌​​‌‌‌‌​‌​​‌​‌‌‌​​​‌‌​‌​​‌​​​​‌​‌‌​‌​‌‌",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "txdrama.js",
+  "capabilities": [
+    "home",
+    "detail",
+    "category",
+    "play",
+    "search"
+  ],
+  "permissions": {
+    "http": [
+      "*.txdrama.com",
+      "*.mgzywbofang.com",
+      "txdrama.com",
+      "*.mnguqts.com",
+      "tx4ca34af9a7.duoapps.workers.dev",
+      "yydsys.qzz.io",
+      "tx02mainimg1214.b-cdn.net",
+      "mnguqts.com",
+      "*.b-cdn.net",
+      "szjhqakmq.com",
+      "*.szjhqakmq.com",
+      "mgzywbofang.com"
+    ],
+    "media": [
+      "mnguqts.com",
+      "tx4ca34af9a7.duoapps.workers.dev",
+      "mgzywbofang.com",
+      "txdrama.com",
+      "*.b-cdn.net",
+      "yydsys.qzz.io",
+      "tx02mainimg1214.b-cdn.net",
+      "szjhqakmq.com",
+      "*.szjhqakmq.com",
+      "*.txdrama.com",
+      "*.mgzywbofang.com",
+      "*.mnguqts.com"
+    ],
+    "storage": true,
+    "login": false,
+    "cloudflare": true
+  },
+  "integrity": {
+    "files": {
+      "txdrama.js": "sha256-ufJ0w7o2pIUzXJCqu4YKLiAhEtZo5pwZCPaz9VlnPsI="
+    }
+  }
+}
