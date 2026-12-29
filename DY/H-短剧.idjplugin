@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "id": "com.idj.hduanju",
+  "name": "H-短剧",
+  "version": "1.0.0",
+  "author": {
+    "name": "小多"
+  },
+  "description": "H-短剧：AI短剧及情色自拍\/无码推荐\/AV明星\/国产精品\/探花\/日本无码等24分类，搜索与在线播放。​‌‌‌‌‌​​​​​​​​‌​‌‌‌​​​​‌​‌​‌‌‌‌‌‌‌​‌​‌​‌​​‌​​‌​‌",
+  "type": "video",
+  "adult": true,
+  "language": [
+    "zh"
+  ],
+  "minAppVersion": "1.6",
+  "entry": "hduanju.js",
+  "capabilities": [
+    "search",
+    "home",
+    "play",
+    "detail",
+    "category"
+  ],
+  "permissions": {
+    "http": [
+      "*.thm3u8.co",
+      "*.xiaonverjtx.click",
+      "*.sysl2026.com",
+      "*.kd-pic6669.com",
+      "*.3sybf.com",
+      "*.thjpg20.cyou",
+      "aim3u8.vip",
+      "3sybf.com",
+      "yydsys.qzz.io",
+      "sysl2026.com",
+      "*.viii155.com",
+      "*.sl260630.top",
+      "*.v155p.com",
+      "thm3u8.co",
+      "thjpg24.cyou",
+      "jp98jpg5.bar",
+      "thjpg20.cyou",
+      "*.shayu260522.top",
+      "v155p.com",
+      "xiaonverjtx.click",
+      "*.jp98jpg5.bar",
+      "viii155.com",
+      "hd909fc5440b.duoapps.workers.dev",
+      "*.98jpg1.vip",
+      "*.thjpg24.cyou",
+      "kd-pic6669.com",
+      "155p261028.com",
+      "*.155p261028.com",
+      "shayu260522.top",
+      "sl260630.top",
+      "*.aim3u8.vip",
+      "98jpg1.vip"
+    ],
+    "media": [
+      "v155p.com",
+      "yydsys.qzz.io",
+      "*.thm3u8.co",
+      "*.thjpg24.cyou",
+      "*.shayu260522.top",
+      "*.3sybf.com",
+      "*.98jpg1.vip",
+      "*.jp98jpg5.bar",
+      "sl260630.top",
+      "shayu260522.top",
+      "kd-pic6669.com",
+      "155p261028.com",
+      "*.thjpg20.cyou",
+      "*.sl260630.top",
+      "jp98jpg5.bar",
+      "*.aim3u8.vip",
+      "*.v155p.com",
+      "*.155p261028.com",
+      "*.xiaonverjtx.click",
+      "*.sysl2026.com",
+      "xiaonverjtx.click",
+      "thjpg24.cyou",
+      "*.viii155.com",
+      "hd909fc5440b.duoapps.workers.dev",
+      "aim3u8.vip",
+      "3sybf.com",
+      "thjpg20.cyou",
+      "98jpg1.vip",
+      "*.kd-pic6669.com",
+      "viii155.com",
+      "sysl2026.com",
+      "thm3u8.co"
+    ],
+    "storage": true,
+    "login": false,
+    "cloudflare": false
+  },
+  "integrity": {
+    "files": {
+      "hduanju.js": "sha256-\/WoQy4avYy+1yNZ3YSk7mHepw2QxopAhMg9sTcRusUM="
+    }
+  }
+}
